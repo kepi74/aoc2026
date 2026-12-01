@@ -1,0 +1,37 @@
+{
+  "name": "aoc-2026",
+  "version": "0.0.1",
+  "description": "",
+  "scripts": {
+    "test": "vitest",
+    "lint": "oxlint --type-aware",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --type-aware --check"
+  },
+  "keywords": [],
+  "author": "",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
+  "type": "module",
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "lint-staged": "^17.6.3",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "vitest": "^5.1.2"
+  },
+  "lint-staged": {
+    "*.{ts}": "oxlint",
+    "*": "oxfmt --no-error-on-unmatched-pattern"
+  }
+}
